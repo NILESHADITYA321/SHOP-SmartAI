@@ -1,0 +1,6 @@
+{
+  "name": "ShopSmart AI",
+  "description": "Intelligent e-commerce product discovery, cross-platform price comparison, historical price intelligence, and AI buying recommendations.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
